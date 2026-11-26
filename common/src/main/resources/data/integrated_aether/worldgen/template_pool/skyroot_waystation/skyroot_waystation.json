@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:skyroot_waystation/skyroot_waystation",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:skyroot_waystation/skyroot_waystation",
+        "processors": "integrated_aether:outpost/machines",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

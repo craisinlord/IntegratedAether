@@ -1,0 +1,8 @@
+{
+  "mobs": [
+    {
+      "name": "aether:fire_minion",
+      "weight": 10
+    }
+  ]
+}

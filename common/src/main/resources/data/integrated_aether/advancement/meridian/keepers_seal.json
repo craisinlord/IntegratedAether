@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "integrated_aether:keepers_seal"
+    },
+    "title": {
+      "translate": "advancement.integrated_aether.meridian.keepers_seal"
+    },
+    "description": {
+      "translate": "advancement.integrated_aether.meridian.keepers_seal.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "integrated_aether:keepers_seal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "integrated_aether:meridian/observatory",
+  "rewards": {
+    "experience": 100
+  }
+}

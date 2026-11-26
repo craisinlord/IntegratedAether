@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:gold_dungeon/forge",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:gold_dungeon/gold_dungeon_forge",
+        "processors": "integrated_aether:gold/room",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

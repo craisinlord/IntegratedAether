@@ -1,0 +1,66 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="All rights reserved"
+
+[[mods]]
+modId="integrated_aether"
+    logoFile="assets/integrated_aether/integrated_aether_logo.png"
+    logoBlur=false
+    version="${version}"
+    displayName="Integrated Aether"
+    authors="CraisinLord"
+    description='''
+    Adds large integrated dungeons to the Aether!
+    '''
+
+[[dependencies.integrated_aether]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.21.2)"
+
+[[dependencies.integrated_aether]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.219,)"
+
+[[dependencies.integrated_aether]]
+    modId="integrated_api"
+    type="required"
+    versionRange="[1.9.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.integrated_aether]]
+    modId="aether"
+    type="required"
+    versionRange="[1.5.10,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.integrated_aether]]
+    modId="create"
+    type="required"
+    versionRange="[6.0.10,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.integrated_aether]]
+    modId="deep_aether"
+    type="optional"
+    versionRange="[1.21.1-1.1.5,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.integrated_aether]]
+    modId="supplementaries"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.integrated_aether]]
+    modId="waystones"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"

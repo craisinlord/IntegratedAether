@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "integrated_aether:item/hour_of_winds"
+  }
+}

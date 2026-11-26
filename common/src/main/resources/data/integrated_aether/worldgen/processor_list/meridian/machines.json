@@ -1,0 +1,18 @@
+{
+  "processors": [
+    {
+      "processor_type": "integrated_api:windmill_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:mechanical_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:quartz_bricks",
+      "required_mod": "supplementaries",
+      "output_block": "supplementaries:checker_block",
+      "probability": 1.0,
+      "otherwise_block": "create:polished_cut_limestone"
+    }
+  ]
+}

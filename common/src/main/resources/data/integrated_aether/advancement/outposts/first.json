@@ -1,0 +1,112 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancement.integrated_aether.outposts.first"
+    },
+    "description": {
+      "translate": "advancement.integrated_aether.outposts.first.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "skyroot_waystation": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "integrated_aether:skyroot_waystation"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "surveyors_post": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "integrated_aether:surveyors_post"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "wrecked_skiff": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "integrated_aether:wrecked_skiff"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "zanite_prospect": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "integrated_aether:zanite_prospect"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "moa_roost": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "integrated_aether:moa_roost"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "skyroot_waystation",
+      "surveyors_post",
+      "wrecked_skiff",
+      "zanite_prospect",
+      "moa_roost"
+    ]
+  ],
+  "parent": "integrated_aether:root",
+  "rewards": {
+    "experience": 20
+  }
+}

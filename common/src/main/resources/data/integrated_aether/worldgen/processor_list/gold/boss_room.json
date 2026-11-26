@@ -1,0 +1,22 @@
+{
+  "processors": [
+    {
+      "processor_type": "aether:boss_room"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:smooth_basalt",
+      "required_mod": "supplementaries",
+      "output_block": "supplementaries:blackstone_tile",
+      "probability": 0.7,
+      "otherwise_block": "minecraft:polished_blackstone"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:smooth_basalt",
+      "required_mod": "supplementaries",
+      "output_block": "minecraft:polished_blackstone",
+      "probability": 1
+    }
+  ]
+}

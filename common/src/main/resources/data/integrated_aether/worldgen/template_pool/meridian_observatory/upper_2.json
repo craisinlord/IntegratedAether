@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:meridian_observatory/upper_2",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:meridian_observatory/meridian_observatory_upper_2",
+        "processors": "integrated_aether:meridian/machines",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

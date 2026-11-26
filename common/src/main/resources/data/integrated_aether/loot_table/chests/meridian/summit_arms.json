@@ -1,0 +1,253 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_lance",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:holy_sword",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:lightning_sword",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:flaming_sword",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:pig_slayer",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:phoenix_bow",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:lightning_knife",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 8,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_gloves",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:obsidian_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:obsidian_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:obsidian_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:obsidian_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:obsidian_gloves",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:gravitite_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:gravitite_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:gravitite_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:gravitite_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:gravitite_gloves",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 4
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "aether:enchanted_gravitite",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:zanite_gemstone",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:golden_amber",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:precision_mechanism",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "min": 28,
+                "max": 38
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

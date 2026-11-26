@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "integrated_aether:meridian_key"
+    },
+    "title": {
+      "translate": "advancement.integrated_aether.meridian.last_keeper"
+    },
+    "description": {
+      "translate": "advancement.integrated_aether.meridian.last_keeper.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "integrated_aether:meridian_key"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "integrated_aether:meridian/keepers_seal",
+  "rewards": {
+    "experience": 300
+  }
+}

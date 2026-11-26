@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "aether:bronze_dungeon",
+      "required": false
+    },
+    {
+      "id": "aether:silver_and_gold_dungeons",
+      "required": false
+    },
+    {
+      "id": "aether:aether_rare",
+      "required": false
+    },
+    {
+      "id": "integrated_aether:meridian_observatory",
+      "required": false
+    }
+  ]
+}

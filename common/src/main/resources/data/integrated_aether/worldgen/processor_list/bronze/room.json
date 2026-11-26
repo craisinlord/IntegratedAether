@@ -1,0 +1,50 @@
+{
+  "processors": [
+    {
+      "processor_type": "integrated_api:trial_spawner_processor",
+      "integrated_api_spawner_resourcelocation": "integrated_aether:bronze",
+      "replace_vanilla_spawners": true,
+      "loot_table": "integrated_aether:spawners/trial/tier_1",
+      "ominous_loot_table": "integrated_aether:spawners/trial/tier_1_ominous",
+      "normal_config": {
+        "total_mobs": 8,
+        "simultaneous_mobs": 3,
+        "total_mobs_added_per_player": 2,
+        "simultaneous_mobs_added_per_player": 1,
+        "ticks_between_spawn": 40,
+        "spawn_range": 4
+      },
+      "ominous_config": {
+        "total_mobs": 12,
+        "simultaneous_mobs": 4,
+        "total_mobs_added_per_player": 2,
+        "simultaneous_mobs_added_per_player": 1,
+        "ticks_between_spawn": 40,
+        "spawn_range": 4
+      },
+      "required_player_range": 14,
+      "target_cooldown_length": 36000
+    },
+    {
+      "processor_type": "integrated_api:windmill_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:mechanical_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:smooth_stone",
+      "required_mod": "supplementaries",
+      "output_block": "supplementaries:stone_tile",
+      "probability": 0.7,
+      "otherwise_block": "minecraft:polished_andesite"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:smooth_stone",
+      "required_mod": "supplementaries",
+      "output_block": "minecraft:polished_andesite",
+      "probability": 1
+    }
+  ]
+}

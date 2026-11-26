@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "integrated_aether:skyroot_waystation",
+      "weight": 3
+    },
+    {
+      "structure": "integrated_aether:moa_roost",
+      "weight": 3
+    },
+    {
+      "structure": "integrated_aether:zanite_prospect",
+      "weight": 2
+    },
+    {
+      "structure": "integrated_aether:surveyors_post",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "salt": 518402377,
+    "spacing": 12,
+    "separation": 5,
+    "super_exclusion_zone": {
+      "chunk_count": 4,
+      "other_set": "#integrated_aether:outposts_avoid"
+    }
+  }
+}

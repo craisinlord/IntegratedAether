@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:meridian_observatory/mid_8",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:meridian_observatory/meridian_observatory_mid_8",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

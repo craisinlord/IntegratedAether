@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:silver_dungeon/arena_base",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:silver_dungeon/silver_dungeon_arena_base",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

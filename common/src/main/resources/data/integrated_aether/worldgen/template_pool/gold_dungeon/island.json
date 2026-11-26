@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:gold_dungeon/island",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:gold_dungeon/gold_dungeon_island",
+        "processors": "integrated_aether:gold/decor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

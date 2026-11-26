@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deep_aether"
+    }
+  ],
+  "processors": [
+    {
+      "processor_type": "deep_aether:boss_room"
+    },
+    {
+      "processor_type": "integrated_api:windmill_bearing_processor"
+    }
+  ]
+}

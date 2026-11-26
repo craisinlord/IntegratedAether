@@ -1,0 +1,7 @@
+{
+  "processors": [
+    {
+      "processor_type": "aether:boss_room"
+    }
+  ]
+}

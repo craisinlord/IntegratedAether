@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:gold_dungeon/arena",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:gold_dungeon/gold_dungeon_arena",
+        "processors": "integrated_aether:gold/boss_room",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

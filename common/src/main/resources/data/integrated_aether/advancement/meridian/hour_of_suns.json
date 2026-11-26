@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "integrated_aether:hour_of_suns"
+    },
+    "title": {
+      "translate": "advancement.integrated_aether.meridian.hour_of_suns"
+    },
+    "description": {
+      "translate": "advancement.integrated_aether.meridian.hour_of_suns.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "integrated_aether:hour_of_suns"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "integrated_aether:meridian/observatory",
+  "rewards": {
+    "experience": 50
+  }
+}

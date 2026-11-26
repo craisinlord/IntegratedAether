@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "create:flywheel"
+    },
+    "title": {
+      "translate": "advancement.integrated_aether.meridian.observatory"
+    },
+    "description": {
+      "translate": "advancement.integrated_aether.meridian.observatory.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "integrated_aether:meridian_observatory"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "integrated_aether:root",
+  "rewards": {
+    "experience": 100
+  }
+}

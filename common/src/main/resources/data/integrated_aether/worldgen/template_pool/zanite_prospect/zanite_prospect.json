@@ -1,0 +1,15 @@
+{
+  "name": "integrated_aether:zanite_prospect/zanite_prospect",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_aether:zanite_prospect/zanite_prospect",
+        "processors": "integrated_aether:outpost/machines",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
