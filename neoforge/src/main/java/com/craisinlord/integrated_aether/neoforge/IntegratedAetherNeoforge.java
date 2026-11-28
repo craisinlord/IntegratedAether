@@ -9,5 +9,6 @@ import net.neoforged.fml.common.Mod;
 public class IntegratedAetherNeoforge {
     public IntegratedAetherNeoforge(IEventBus modEventBus, ModContainer modContainer) {
         IntegratedAetherNeoforgeRegistries.register(modEventBus);
+        IntegratedAetherKeepers.register();
     }
 }

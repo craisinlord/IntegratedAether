@@ -21,7 +21,7 @@
   "advancement.integrated_aether.meridian.hour_of_suns": "High Noon",
   "advancement.integrated_aether.meridian.hour_of_suns.desc": "Recover the Hour of Suns",
   "advancement.integrated_aether.meridian.keepers_seal": "Keeper No More",
-  "advancement.integrated_aether.meridian.keepers_seal.desc": "Take a seal from a Keeper",
+  "advancement.integrated_aether.meridian.keepers_seal.desc": "Defeat a Keeper",
   "advancement.integrated_aether.meridian.last_keeper": "Out of Time",
   "advancement.integrated_aether.meridian.last_keeper.desc": "Defeat the Keeper of the Meridian",
   "advancement.integrated_aether.meridian.vault": "Worth the Wait",
@@ -29,5 +29,9 @@
   "advancement.integrated_aether.outposts.first": "Signs of Life",
   "advancement.integrated_aether.outposts.first.desc": "Find an outpost in the Aether",
   "advancement.integrated_aether.outposts.all": "Charted Skies",
-  "advancement.integrated_aether.outposts.all.desc": "Visit every kind of Aether outpost"
+  "advancement.integrated_aether.outposts.all.desc": "Visit every kind of Aether outpost",
+  "jei.integrated_aether.info.hour_of_tides": "Found in the Meridian Observatory's flooded west room, on the ground floor.\n\nSet all three Hours on the roof stands to wake the Keepers.",
+  "jei.integrated_aether.info.hour_of_winds": "Found in the Meridian Observatory's east wing. Hit the targets to get it.\n\nSet all three Hours on the roof stands to wake the Keepers.",
+  "jei.integrated_aether.info.hour_of_suns": "Found in the Meridian Observatory's sun forge. Play a music disc to get it.\n\nSet all three Hours on the roof stands to wake the Keepers.",
+  "jei.integrated_aether.info.meridian_key": "Dropped by the Keeper of the Meridian.\n\nOpens the vaults at the top of the Meridian Observatory."
 }

@@ -7,21 +7,21 @@
   ],
   "mobs": [
     {
-      "name": "aether:sentry",
-      "weight": 6
-    },
-    {
       "name": "aether:evil_whirlwind",
-      "weight": 3
+      "weight": 4
     },
     {
-      "name": "deep_aether:venomite",
-      "weight": 5,
-      "optional": true
+      "name": "minecraft:breeze",
+      "weight": 4
     },
     {
       "name": "deep_aether:baby_zephyr",
-      "weight": 2,
+      "weight": 4,
+      "optional": true
+    },
+    {
+      "name": "deep_aether:venomite",
+      "weight": 3,
       "optional": true
     }
   ]

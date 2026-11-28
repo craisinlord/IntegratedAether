@@ -6,17 +6,6 @@
       "bonus_rolls": 0.0,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "integrated_aether:keepers_seal",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "bonus_rolls": 0.0,
-      "entries": [
-        {
           "type": "minecraft:loot_table",
           "value": "integrated_aether:spawners/trial/tier_3",
           "weight": 1

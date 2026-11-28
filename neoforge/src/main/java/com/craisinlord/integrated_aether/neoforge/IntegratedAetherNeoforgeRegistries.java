@@ -34,7 +34,6 @@ public final class IntegratedAetherNeoforgeRegistries {
                             HOUR_OF_TIDES.get(),
                             HOUR_OF_WINDS.get(),
                             HOUR_OF_SUNS.get(),
-                            KEEPERS_SEAL.get(),
                             MERIDIAN_KEY.get()
                     )
             );

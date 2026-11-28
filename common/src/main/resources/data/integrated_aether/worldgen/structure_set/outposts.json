@@ -14,14 +14,14 @@
     },
     {
       "structure": "integrated_aether:surveyors_post",
-      "weight": 1
+      "weight": 2
     }
   ],
   "placement": {
     "type": "integrated_api:advanced_random_spread",
     "salt": 518402377,
-    "spacing": 12,
-    "separation": 5,
+    "spacing": 24,
+    "separation": 12,
     "super_exclusion_zone": {
       "chunk_count": 4,
       "other_set": "#integrated_aether:outposts_avoid"

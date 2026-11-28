@@ -7,17 +7,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "integrated_aether:hour_of_tides",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "aether:neptune_helmet",
           "weight": 1
         },

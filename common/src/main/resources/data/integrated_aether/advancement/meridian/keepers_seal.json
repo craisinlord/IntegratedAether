@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "integrated_aether:keepers_seal"
+      "id": "aether:victory_medal"
     },
     "title": {
       "translate": "advancement.integrated_aether.meridian.keepers_seal"
@@ -15,12 +15,47 @@
     "hidden": false
   },
   "criteria": {
-    "done": {
-      "trigger": "minecraft:inventory_changed",
+    "tides": {
+      "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "items": [
+        "entity": [
           {
-            "items": "integrated_aether:keepers_seal"
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:bogged",
+              "nbt": "{Tags:[\"integrated_aether.keeper_of_tides\"]}"
+            }
+          }
+        ]
+      }
+    },
+    "winds": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:breeze",
+              "nbt": "{Tags:[\"integrated_aether.keeper_of_winds\"]}"
+            }
+          }
+        ]
+      }
+    },
+    "suns": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:blaze",
+              "nbt": "{Tags:[\"integrated_aether.keeper_of_suns\"]}"
+            }
           }
         ]
       }
@@ -28,7 +63,9 @@
   },
   "requirements": [
     [
-      "done"
+      "tides",
+      "winds",
+      "suns"
     ]
   ],
   "parent": "integrated_aether:meridian/observatory",
